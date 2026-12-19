@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#121212">
+<meta property="og:title" content="Golden Hour's Café &amp; Coffee House – Varanasi">
+<meta property="og:description" content="Pure Veg café in Varanasi. Freshly made food, bonfire and good vibes.">
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://cdn.tailwindcss.com/3.4.17" crossorigin>
+<title>Golden Hour's Café &amp; Coffee House – Varanasi</title>
+<meta name="description" content="Pure Veg café in Varanasi. Freshly made food, bonfire and good vibes. Order online.">
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+<script>
+tailwind.config={theme:{extend:{colors:{ink:'#121212',coal:'#1A1A1A',cream:'#F5F5F0',mute:'#A0A0A0',amber:'#D9822B',gold:'#E09F3E'},fontFamily:{serif:['"Playfair Display"','serif'],sans:['Inter','sans-serif']}}}}
+</script>
+<style>
+html{scroll-behavior:smooth;scroll-padding-top:80px;-webkit-text-size-adjust:100%}
+body{overflow-x:clip;-webkit-font-smoothing:antialiased}
+header{padding-top:env(safe-area-inset-top)}
+.hero{min-height:100vh;min-height:100svh}
+#mnav{display:none}#mnav.open{display:flex}@media(min-width:768px){#mnav{display:none!important}}
+#tabs{scrollbar-width:none;scroll-snap-type:x proximity}#tabs::-webkit-scrollbar{display:none}#tabs .tab{scroll-snap-align:center}
+@media(max-width:767px){#tabs{position:sticky;top:calc(64px + env(safe-area-inset-top));z-index:20;margin-inline:-1rem;padding:.6rem 1rem;background:rgba(26,26,26,.94);backdrop-filter:blur(8px)}}
+#drawer{height:100vh;height:100dvh;padding-bottom:env(safe-area-inset-bottom)}
+#fabs{bottom:calc(1.25rem + env(safe-area-inset-bottom))}
+article img.ph-img{opacity:0;transition:opacity .4s}article img.ph-img.ready{opacity:1}
+.logo-wrap img{opacity:0;transition:opacity .3s}.logo-wrap img.ready{opacity:1}
+body{background:#121212;color:#F5F5F0;font-family:Inter,sans-serif}
+.ph{background:linear-gradient(135deg,#2a1d10,#1A1A1A)}
+.hair{border:1px solid rgba(224,159,62,.22)}
+.tab.on{background:#D9822B;color:#121212;border-color:#D9822B}
+.btn{background:linear-gradient(#E09F3E,#D9822B);color:#121212;font-weight:600;border-radius:8px;transition:filter .2s}
+.btn:hover{filter:brightness(1.1)}
+.btn-o{border:1px solid #E09F3E;color:#E09F3E;border-radius:8px;font-weight:600;transition:all .2s}
+.btn-o:hover{background:#E09F3E;color:#121212}
+input,select{font-size:16px;background:#121212;border:1px solid #333;border-radius:8px;padding:.6rem .8rem;width:100%;color:#F5F5F0}
+input:focus{outline:none;border-color:#E09F3E}
+:focus-visible{outline:2px solid #E09F3E;outline-offset:2px}
+#drawer{transition:transform .3s}
+.social{display:inline-flex;align-items:center;justify-content:center;width:46px;height:46px;border-radius:9999px;border:1px solid rgba(224,159,62,.4);color:#E09F3E;transition:all .25s}
+.social:hover{background:#E09F3E;color:#121212;box-shadow:0 0 18px rgba(224,159,62,.65)}
+.social.sm{width:38px;height:38px}
+.size button{padding:.2rem .7rem;font-size:.75rem;border-radius:9999px;color:#A0A0A0;transition:all .2s}
+.size button.on{background:#E09F3E;color:#121212;font-weight:600}
+.logo-wrap{position:relative;display:inline-flex;align-items:center;justify-content:center;border-radius:9999px;overflow:hidden;border:1px solid rgba(217,130,43,.6);background:#121212;flex-shrink:0}
+.logo-wrap img{width:100%;height:100%;object-fit:cover}
+.logo-fb{display:none;position:absolute;inset:0;align-items:center;justify-content:center;font-family:"Playfair Display",serif;font-style:italic;color:#E09F3E;background:radial-gradient(circle,#2a1d10,#121212)}
+.logo-wrap.nologo img{display:none}
+.logo-wrap.nologo .logo-fb{display:flex}
+.fab{box-shadow:0 6px 20px rgba(0,0,0,.5);opacity:.92}
+.fab:hover{opacity:1;transform:scale(1.06)}
+.veg{display:inline-flex;align-items:center;justify-content:center;flex-shrink:0;width:15px;height:15px;border:2px solid #0f8a3c;border-radius:3px;margin-top:3px}
+.veg i{width:7px;height:7px;border-radius:9999px;background:#0f8a3c}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<header class="fixed top-0 inset-x-0 z-40 bg-ink/70 backdrop-blur-md border-b border-gold/20">
+  <div class="max-w-7xl mx-auto h-16 px-4 flex items-center justify-between">
+    <a href="#home" class="flex items-center gap-3">
+      <span class="logo-wrap w-11 h-11" data-logo><img data-asset="logo|golden-hours-logo|image-7ad014" alt="Golden Hour's Café logo" onerror="this.parentNode.classList.add('nologo')"><span class="logo-fb text-sm">GH</span></span>
+      <span class="font-serif text-gold text-lg italic leading-none">Golden Hour's<span class="block not-italic text-[9px] tracking-[.25em] text-mute mt-1">CAFÉ &amp; COFFEE HOUSE</span></span>
+    </a>
+    <nav class="hidden md:flex gap-8 text-xs tracking-widest uppercase">
+      <a class="hover:text-gold" href="#home">Home</a><a class="hover:text-gold" href="#story">Our Story</a><a class="hover:text-gold" href="#menu">Menu</a><a class="hover:text-gold" href="#contact">Contact</a>
+    </nav>
+    <div class="flex items-center gap-2">
+      <button id="cartBtn" aria-label="Open cart" class="relative p-2 hover:text-gold">
+        <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" viewBox="0 0 24 24"><path d="M6 7h12l-1 13H7L6 7zM9 7a3 3 0 016 0"/></svg>
+        <span id="badge" class="absolute -top-0.5 -right-0.5 bg-amber text-ink text-[11px] font-bold rounded-full min-w-[18px] h-[18px] flex items-center justify-center hidden">0</span>
+      </button>
+      <button id="burger" aria-label="Menu" class="md:hidden p-2"><svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    </div>
+  </div>
+  <nav id="mnav" class="flex-col px-4 py-3 text-sm tracking-widest uppercase gap-4 bg-ink/95 border-t border-gold/10">
+    <a href="#home">Home</a><a href="#story">Our Story</a><a href="#menu">Menu</a><a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section id="home" class="hero relative flex items-center justify-center text-center px-6 ph">
+  <img data-asset="hero|banner|cafe|cover" alt="" fetchpriority="high" decoding="async" class="ph-img absolute inset-0 w-full h-full object-cover" onerror="this.remove()">
+  <div class="absolute inset-0 bg-gradient-to-b from-ink/70 via-ink/55 to-ink"></div>
+  <div class="relative max-w-3xl pt-16">
+    <span class="logo-wrap w-[120px] h-[120px] mx-auto" style="box-shadow:0 0 45px rgba(224,159,62,.45)" data-logo><img data-asset="logo|golden-hours-logo|image-7ad014" alt="Golden Hour's Café &amp; Coffee House – River • Ghat • Brew" onerror="this.parentNode.classList.add('nologo')"><span class="logo-fb text-4xl">GH</span></span>
+    <p class="mt-6 text-gold text-xs md:text-sm tracking-[.3em] uppercase">Golden Hour's Café &amp; Coffee House &middot; Varanasi</p>
+    <h1 class="mt-3 font-serif font-bold text-5xl sm:text-6xl md:text-7xl leading-[1.05]">Where Taste<br><span class="text-gold italic">Meets Elegance.</span></h1>
+    <p id="tagline" class="mt-6 text-cream/85 text-base md:text-lg"></p>
+    <p id="heroHours" class="mt-2 text-mute text-sm"></p>
+    <a href="#menu" class="btn inline-block mt-9 px-9 py-3.5 text-sm tracking-widest uppercase">Order Now</a>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="story" class="bg-ink py-20 px-6 text-center">
+  <div class="flex items-center justify-center gap-5 max-w-xl mx-auto">
+    <span class="h-px flex-1 bg-gold/60"></span>
+    <h2 class="font-serif text-3xl md:text-4xl">The Golden Experience</h2>
+    <span class="h-px flex-1 bg-gold/60"></span>
+  </div>
+  <p class="max-w-xl mx-auto mt-6 text-mute leading-relaxed">By the ghats of Varanasi, we serve 100% pure vegetarian food made fresh, from steaming momos and Chinese favourites to wholesome thalis, morning kachori-jalebi and a proper cup of chai or coffee. Stay for the bonfire, the river breeze and the good company.</p>
+  <a href="#menu" class="btn-o inline-block mt-8 px-7 py-3 text-sm">Explore Menu</a>
+</section>
+
+<!-- MENU -->
+<section id="menu" class="bg-coal py-20 px-4">
+  <div class="max-w-7xl mx-auto">
+    <h2 class="font-serif text-3xl md:text-4xl text-center">Our Menu</h2>
+    <div class="w-16 h-px bg-gold mx-auto mt-4"></div>
+    <p class="text-center text-mute text-sm mt-3">All items are Pure Veg &middot; Prices in ₹</p>
+    <div id="tabs" class="flex gap-2 overflow-x-auto md:flex-wrap md:justify-center mt-6 md:mt-8 pb-2"></div>
+    <div id="grid" class="mt-8"></div>
+  </div>
+</section>
+
+<!-- SCAN & PAY -->
+<section id="pay" class="bg-ink py-20 px-6">
+  <div class="max-w-sm mx-auto rounded-2xl bg-coal p-6 text-center" style="border:1px solid rgba(224,159,62,.5)">
+    <h2 class="font-serif text-2xl leading-snug">Scan &amp; Pay<br><span class="text-gold text-lg">PhonePe Accepted Here</span></h2>
+    <div class="w-56 h-56 mx-auto mt-5 rounded-xl bg-white p-2 flex items-center justify-center overflow-hidden">
+      <img id="payQr" data-asset="phonepe-qr|qr|phonepe|upi-qr" alt="PhonePe UPI QR code" class="w-full h-full object-contain" onerror="this.style.display='none';document.getElementById('payQrMiss').style.display='block'">
+      <p id="payQrMiss" class="hidden text-xs text-ink px-2">QR image not found. Upload an image named <b>phonepe-qr</b>.</p>
+    </div>
+    <p class="mt-4 text-cream font-semibold" id="payMerchant"></p>
+    <p class="text-mute text-sm mt-1">Scan &amp; Pay using PhonePe or any UPI app</p>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="bg-coal py-20 px-6 text-center">
+  <h2 class="font-serif text-3xl md:text-4xl">Order &amp; Connect</h2>
+  <div class="w-16 h-px bg-gold mx-auto mt-4"></div>
+  <p id="cHours" class="text-mute mt-5"></p>
+  <div id="contactBtns" class="flex flex-wrap justify-center gap-4 mt-8"></div>
+  <p id="cPhone" class="mt-6 text-cream font-medium"></p>
+</section>
+
+<!-- FOOTER -->
+<footer class="bg-coal border-t border-gold/20 py-12 px-6">
+  <div class="max-w-6xl mx-auto grid gap-8 md:grid-cols-3 text-sm text-mute">
+    <div class="flex items-center gap-3">
+      <span class="logo-wrap w-[72px] h-[72px]" data-logo><img data-asset="logo|golden-hours-logo|image-7ad014" alt="Golden Hour's logo" onerror="this.parentNode.classList.add('nologo')"><span class="logo-fb">GH</span></span>
+      <div><div class="font-serif text-gold text-xl italic">Golden Hour's</div><div class="text-[10px] tracking-[.25em]">CAFÉ &amp; COFFEE HOUSE</div><p class="mt-1">Varanasi &middot; Pure Veg</p></div>
+    </div>
+    <div><h3 class="text-cream font-semibold mb-2">Hours</h3><p id="fHours"></p><p class="mt-2" id="fTag"></p></div>
+    <div><h3 class="text-cream font-semibold mb-2">Get in touch</h3><p id="fPhone"></p><div id="footBtns" class="flex gap-3 mt-3"></div></div>
+  </div>
+  <p class="text-center text-xs text-mute/70 mt-10">&copy; <span id="yr"></span> Golden Hour's Café &amp; Coffee House. All rights reserved.</p>
+</footer>
+
+<!-- FLOATING QUICK CONNECT -->
+<div class="fixed bottom-5 right-4 z-30 flex flex-col gap-3" id="fabs"></div>
+
+<!-- CART DRAWER -->
+<div id="ov" class="fixed inset-0 bg-black/60 z-40 hidden"></div>
+<aside id="drawer" class="fixed top-0 right-0 w-full max-w-md bg-coal z-50 translate-x-full flex flex-col" aria-label="Cart">
+  <div class="flex items-center justify-between p-5 border-b border-gold/20">
+    <h2 class="font-serif text-2xl">Your Order</h2>
+    <button id="closeCart" aria-label="Close" class="text-2xl text-mute hover:text-gold">&times;</button>
+  </div>
+  <div id="items" class="flex-1 overflow-y-auto p-5 space-y-4"></div>
+  <div id="cartFoot" class="p-5 border-t border-gold/20 space-y-3 text-sm">
+    <div class="grid grid-cols-3 gap-2" id="otypes"></div>
+    <div class="space-y-1 text-mute">
+      <div class="flex justify-between"><span>Subtotal</span><span id="sSub"></span></div>
+      <div class="flex justify-between hidden" id="rGst"><span id="gstL"></span><span id="sGst"></span></div>
+      <div class="flex justify-between hidden" id="rFee"><span>Packing &amp; delivery</span><span id="sFee"></span></div>
+      <div class="flex justify-between text-cream text-lg font-semibold pt-2 border-t border-gold/20"><span>Grand Total</span><span id="sTot" class="text-gold"></span></div>
+    </div>
+    <button id="checkout" class="btn w-full py-3">Checkout</button>
+  </div>
+</aside>
+
+<!-- CHECKOUT MODAL -->
+<div id="co" class="fixed inset-0 z-[60] bg-black/70 hidden items-center justify-center p-4 overflow-y-auto">
+  <div class="bg-coal hair rounded-xl w-full max-w-md p-6 my-auto">
+    <h2 class="font-serif text-2xl mb-4">Your details</h2>
+    <form id="form" class="space-y-3 text-sm">
+      <div><label class="text-mute" for="fName">Customer name</label><input id="fName" required autocomplete="name"></div>
+      <div><label class="text-mute" for="fTel">Phone number</label><input id="fTel" type="tel" required pattern="[0-9+ ]{10,15}" autocomplete="tel"></div>
+      <div id="addrWrap"><label class="text-mute" id="addrL" for="fAddrIn">Delivery address</label><input id="fAddrIn" required></div>
+      <fieldset class="space-y-2">
+        <legend class="text-mute mb-1">Payment</legend>
+        <label class="flex items-center gap-2 hair rounded-lg p-3 cursor-pointer"><input type="radio" name="pay" value="upi" checked class="!w-auto"> Pay Online via PhonePe UPI</label>
+        <label class="flex items-center gap-2 hair rounded-lg p-3 cursor-pointer"><input type="radio" name="pay" value="cash" class="!w-auto"> <span id="cashL">Cash on Delivery</span></label>
+      </fieldset>
+      <div id="upiBox" class="hair rounded-xl p-4 text-center bg-ink">
+        <div class="w-48 h-48 mx-auto rounded-lg bg-white p-2 flex items-center justify-center overflow-hidden">
+          <img id="qrImg" data-asset="phonepe-qr|qr|phonepe|upi-qr" alt="PhonePe UPI QR code" class="w-full h-full object-contain" onerror="this.style.display='none';document.getElementById('qrMiss').style.display='block'">
+          <p id="qrMiss" class="hidden text-xs text-ink px-2">QR image not found. Upload an image named <b>phonepe-qr</b>.</p>
+        </div>
+        <p class="mt-3 text-cream font-medium">Scan &amp; Pay using PhonePe or any UPI app</p>
+        <p class="text-mute text-xs mt-1">Merchant: <span id="merchant"></span></p>
+        <p class="text-gold font-semibold mt-2">Amount: <span id="upiAmt"></span></p>
+        <input id="fUtr" class="mt-3" placeholder="UTR / Transaction ID (optional)" autocomplete="off">
+      </div>
+      <div class="flex gap-3 pt-2">
+        <button type="button" id="coCancel" class="btn-o flex-1 py-3">Back</button>
+        <button class="btn flex-1 py-3">Place Order</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<!-- CONFIRMATION -->
+<div id="done" class="fixed inset-0 z-[60] bg-black/70 hidden items-center justify-center p-4 overflow-y-auto">
+  <div class="bg-coal hair rounded-xl w-full max-w-md p-6 my-auto text-sm">
+    <h2 class="font-serif text-2xl text-gold">Order placed</h2>
+    <p class="text-mute mt-1">Order ID <b class="text-cream" id="oid"></b></p>
+    <div id="osum" class="mt-4 space-y-1 text-mute"></div>
+    <p class="text-mute text-xs mt-4">Tap below to send your order to us on WhatsApp so we can confirm it.</p>
+    <a id="wa" target="_blank" rel="noopener" class="btn block text-center w-full py-3 mt-3">Send Order on WhatsApp</a>
+    <button id="newOrder" class="btn-o w-full py-3 mt-3">Done</button>
+  </div>
+</div>
+
+<script>
+/* ================= EDITABLE CONFIG ================= */
+const CONFIG = {
+  restaurant: "Golden Hour's Café & Coffee House",
+  tagline: "Pure Veg • Freshly Made • Bonfire & Good Vibes",
+  hours: "Open Daily, 7:00 AM – 12:00 AM (Midnight)",
+
+  // IMAGES ARE AUTOMATIC - no paths needed. Upload files anywhere in the repo, named:
+  //   logo, hero, phonepe-qr   and one per dish, e.g. veg-momos, paneer-chowmein, coke
+  //   (or one per category: momos, chinese, burgers, sandwiches, morning-snacks, hot-beverages, cold-beverages)
+  upiMerchantName: "Dhruv Pandey",
+
+  // Contact & social
+  phoneDisplay: "+91 70846 18411",
+  phoneTel: "+917084618411",          // used in tel: link
+  whatsappNumber: "917084618411",     // country code + number, no "+" or spaces
+  instagram: "https://www.instagram.com/goldenhoursfamilyreasturant",
+  facebook: "https://www.facebook.com/profile.php?id=61597836776817",
+
+  // Charges (set to 0 to hide). Applied per order.
+  gstPercent: 0,
+  deliveryFee: 0,                     // ₹ added to Delivery orders
+  packingFee: 0,                      // ₹ added to Delivery & Pickup orders
+
+  // Short italic line under each category heading
+  taglines: {
+    "Thali & Combos":"Chef's Specials, a full plate of comfort",
+    "Momos":"Steamed fresh, served with fiery chutney",
+    "Chinese":"From the wok, hot and lively",
+    "Burgers":"Toasted buns, crisp and generous",
+    "Sandwiches":"Grilled golden, cut and crisp",
+    "Morning Snacks":"Best before the city wakes",
+    "Hot Beverages":"Slow-brewed, made to linger",
+    "Cold Beverages":"Served ice-cold, always refreshing"
+  },
+
+  categories: ["Thali & Combos","Momos","Chinese","Burgers","Sandwiches","Morning Snacks","Hot Beverages","Cold Beverages"],
+
+  // price: number  OR  sizes: {Half: n, Full: n}
+  // Optional per item: desc (1 line), img (optional manual override; normally leave out). Without img a styled placeholder shows.
+  menu: [
+    // Thali & Combos (Chef's Specials)
+    {id:1,  cat:"Thali & Combos", name:"Veg Plain Thali", desc:"Plain Daal, Plain Rice, Sabji, Salad, 2 Roti, Achar", price:150, special:true},
+    {id:2,  cat:"Thali & Combos", name:"Veg Premium Thali", desc:"Daal Fry, Jeera Rice, Shahi Paneer, 2 Butter Roti, Salad, Achar", price:250, special:true},
+    {id:3,  cat:"Thali & Combos", name:"Chinese Platter Combo", desc:"Paneer Chowmein + Paneer Chilli + 1 Cold/Hot Drink", price:249, special:true},
+    // Momos
+    {id:4,  cat:"Momos", name:"Veg Momos", desc:"Crisp veggies, steamed softly. Served with fiery chutney.", price:60},
+    {id:5,  cat:"Momos", name:"Soyabean Momos", desc:"Hearty, protein-packed steamed bites. Served with fiery chutney.", price:70},
+    {id:6,  cat:"Momos", name:"Paneer Momos", desc:"Soft, creamy, gently spiced. Served with fiery chutney.", price:80},
+    // Chinese
+    {id:7,  cat:"Chinese", name:"Veg Chowmein", sizes:{Half:80, Full:150}},
+    {id:8,  cat:"Chinese", name:"Paneer Chowmein", sizes:{Half:100, Full:180}},
+    {id:9,  cat:"Chinese", name:"Manchurian", sizes:{Half:110, Full:200}},
+    {id:10, cat:"Chinese", name:"Chilli Paneer", sizes:{Half:180, Full:280}},
+    {id:11, cat:"Chinese", name:"Fried Rice", sizes:{Half:90, Full:170}},
+    {id:12, cat:"Chinese", name:"Paneer Fried Rice", sizes:{Half:130, Full:230}},
+    // Burgers
+    {id:13, cat:"Burgers", name:"Veg Burger", price:50},
+    {id:14, cat:"Burgers", name:"Aloo Tikki Burger", price:60},
+    {id:15, cat:"Burgers", name:"Cheese Burger", price:70},
+    {id:16, cat:"Burgers", name:"Paneer Cheese Burger", price:110},
+    // Sandwiches
+    {id:17, cat:"Sandwiches", name:"Plain Sandwich", price:40},
+    {id:18, cat:"Sandwiches", name:"Corn Sandwich", price:60},
+    {id:19, cat:"Sandwiches", name:"Cheese Sandwich", price:70},
+    // Morning Snacks
+    {id:20, cat:"Morning Snacks", name:"Kachori Sabzi + Jalebi", price:50},
+    // Hot Beverages
+    {id:21, cat:"Hot Beverages", name:"Tea", price:20},
+    {id:22, cat:"Hot Beverages", name:"Adrak Tea", price:30},
+    {id:23, cat:"Hot Beverages", name:"Elaichi Tea", price:30},
+    {id:24, cat:"Hot Beverages", name:"Laung Tea", price:30},
+    {id:25, cat:"Hot Beverages", name:"Coffee", price:40},
+    {id:26, cat:"Hot Beverages", name:"Light Coffee", price:40},
+    {id:27, cat:"Hot Beverages", name:"Black Coffee", price:40},
+    {id:28, cat:"Hot Beverages", name:"Strong Coffee", price:50},
+    // Cold Beverages
+    {id:29, cat:"Cold Beverages", name:"Cold Drink", price:20},
+    {id:30, cat:"Cold Beverages", name:"Coke", price:40},
+    {id:31, cat:"Cold Beverages", name:"Thumbs Up", price:40},
+    {id:32, cat:"Cold Beverages", name:"Sprite", price:40},
+    {id:33, cat:"Cold Beverages", name:"Mango Juice", price:60}
+  ]
+};
+/* ==================================================== */
+
+
+/* ================= AUTO ASSETS =================
+ Finds images by NAME only (any folder, any capitalisation, webp/jpg/jpeg/png/avif/svg).
+ On *.github.io it lists the repo once (cached 10 min); elsewhere it probes the site root. */
+const slug=t=>t.toLowerCase().replace(/&/g,"and").replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");
+const IMG=/\.(avif|webp|jpe?g|png|gif|svg)$/i;
+let _idx;
+function loadIndex(){ return _idx||(_idx=(async()=>{
+  const h=location.hostname; if(!/\.github\.io$/.test(h)) return null;
+  const owner=h.split(".")[0], seg=location.pathname.split("/")[1], repo=(seg&&!seg.includes("."))?seg:h, key="gh-idx:"+owner+"/"+repo;
+  try{ const c=JSON.parse(localStorage.getItem(key)||"null"); if(c&&Date.now()-c.t<6e5) return c.m; }catch(e){}
+  try{
+    const r=await fetch(`https://api.github.com/repos/${owner}/${repo}/git/trees/HEAD?recursive=1`); if(!r.ok) throw 0;
+    const files=(await r.json()).tree.filter(f=>f.type==="blob").map(f=>f.path);
+    const home=files.filter(p=>/(^|\/)index\.html$/i.test(p)).sort((a,b)=>a.length-b.length)[0]||"index.html", base=home.slice(0,home.length-10);
+    const m={}; files.filter(p=>p.startsWith(base)&&IMG.test(p)).forEach(p=>{const rel=p.slice(base.length), k=slug(rel.split("/").pop().replace(IMG,"")); if(!m[k]) m[k]=encodeURI(rel)});
+    try{localStorage.setItem(key,JSON.stringify({t:Date.now(),m}))}catch(e){}
+    return m;
+  }catch(e){ try{const c=JSON.parse(localStorage.getItem(key)||"null"); if(c) return c.m}catch(_){} return null; }
+})()); }
+const probe=n=>new Promise(res=>{const x=["webp","jpg","jpeg","png"];let i=0;const t=()=>{if(i>=x.length)return res(null);const u=n+"."+x[i++],im=new Image();im.onload=()=>res(u);im.onerror=t;im.src=u};t()});
+const _hit={};
+async function asset(names){
+  const m=await loadIndex();
+  for(const n of names){ if(m){ if(m[n]) return m[n]; continue; }
+    if(!(n in _hit)) _hit[n]=probe(n); const u=await _hit[n]; if(u) return u; }
+  return null;
+}
+function hydrate(root=document){
+  root.querySelectorAll("img[data-asset]:not([data-done])").forEach(el=>{
+    el.dataset.done=1; el.classList.add("ph-img");
+    asset(el.dataset.asset.split("|").map(slug)).then(u=>{
+      if(!u) return el.dispatchEvent(new Event("error"));
+      el.onload=()=>el.classList.add("ready"); el.src=u;
+      if(el.closest("[data-logo]")&&!window._fav){window._fav=1;document.querySelectorAll("link[rel=icon]").forEach(l=>l.remove());const l=document.createElement("link");l.rel="icon";l.href=u;document.head.appendChild(l)}
+    });
+  });
+}
+/* ============================================== */
+const $=s=>document.querySelector(s), inr=n=>"₹"+Math.round(n).toLocaleString("en-IN");
+const ICON={
+  phone:'<svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 01-2.2 2 19.8 19.8 0 01-8.6-3.1 19.5 19.5 0 01-6-6A19.8 19.8 0 012.1 4.2 2 2 0 014.1 2h3a2 2 0 012 1.7c.1 1 .4 1.9.7 2.8a2 2 0 01-.5 2.1L8.1 9.9a16 16 0 006 6l1.3-1.3a2 2 0 012.1-.4c.9.3 1.8.6 2.8.7a2 2 0 011.7 2z"/></svg>',
+  wa:'<svg width="22" height="22" fill="currentColor" viewBox="0 0 24 24"><path d="M12.04 2a9.9 9.9 0 00-8.5 14.9L2 22l5.25-1.38A9.9 9.9 0 1012.04 2zm0 1.8a8.1 8.1 0 11-4.3 15l-.3-.2-3.1.8.83-3-.2-.3A8.1 8.1 0 0112.04 3.8zM8.6 7.5c-.2 0-.5.1-.7.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3 2.4.9 2.9.7 3.4.7.5-.1 1.7-.7 1.9-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3l-1.9-.9c-.3-.1-.5-.1-.7.1l-.9 1.1c-.2.2-.3.2-.6.1-.3-.1-1.200-.5-2.300-1.400-.9-.8-1.400-1.700-1.600-2-.2-.3 0-.4.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.100c-.2-.5-.4-.5-.6-.5z"/></svg>',
+  ig:'<svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>',
+  fb:'<svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path d="M13.5 22v-8.2h2.8l.5-3.3h-3.3V8.4c0-.9.4-1.7 1.8-1.7H17V3.8C16.700 3.700 15.700 3.600 14.600 3.600c-2.500 0-4.100 1.500-4.100 4.200v2.700H7.700v3.300h2.800V22h3z"/></svg>'
+};
+const waLink=(txt)=>`https://wa.me/${CONFIG.whatsappNumber}`+(txt?`?text=${encodeURIComponent(txt)}`:"");
+const itemOf=id=>CONFIG.menu.find(d=>d.id==id);
+let cart={}, cat="All", type="delivery", sel={};   // cart key: "id|size"
+
+function priceOf(d,size){return d.sizes?d.sizes[size]:d.price}
+function defSize(d){return sel[d.id]||(d.sizes?Object.keys(d.sizes)[0]:"")}
+
+const EMOJI={"Thali & Combos":"🍛","Momos":"🥟","Chinese":"🍜","Burgers":"🍔","Sandwiches":"🥪","Morning Snacks":"🫓","Hot Beverages":"☕","Cold Beverages":"🥤"};
+function addCtl(d){
+  const size=defSize(d), key=d.id+"|"+size, q=cart[key]||0;
+  if(!q) return `<button data-add="${key}" class="btn px-3.5 py-1.5 text-xs sm:text-sm">+ Add</button>`;
+  return `<div class="flex items-center gap-2 hair rounded-lg px-1 py-0.5"><button data-dec="${key}" class="w-9 h-9 text-lg text-gold" aria-label="Remove one">−</button><span class="w-4 text-center font-semibold text-sm">${q}</span><button data-add="${key}" class="w-9 h-9 text-lg text-gold" aria-label="Add one">+</button></div>`;
+}
+const badgeTxt=(d,s)=>(d.sizes?s.toUpperCase()+" ":"")+inr(priceOf(d,s));
+function card(d){
+  const size=defSize(d), desc=d.desc||CONFIG.taglines[d.cat]||"";
+  const photo=d.img?`<img src="${d.img}" alt="${d.name}" loading="lazy" decoding="async" class="ph-img ready absolute inset-0 w-full h-full object-cover" onerror="this.remove()">`:`<img data-asset="${slug(d.name)}|${slug(d.cat)}" alt="${d.name}" loading="lazy" decoding="async" class="absolute inset-0 w-full h-full object-cover" onerror="this.remove()">`;
+  const toggle=d.sizes?`<div class="size hair rounded-full p-0.5 flex" role="group" aria-label="Size">${Object.keys(d.sizes).map(s=>`<button data-size="${d.id}|${s}" class="${s===size?'on':''}">${s}</button>`).join("")}</div>`:"";
+  const price=`<span class="text-gold font-semibold text-lg" data-price="${d.id}">${inr(priceOf(d,size))}</span>`;
+  const row=d.sizes
+    ?`<div class="flex items-center justify-between gap-2 flex-wrap">${price}${toggle}</div><div data-ctl="${d.id}" class="flex justify-end mt-2">${addCtl(d)}</div>`
+    :`<div class="flex items-center justify-between gap-2">${price}<div data-ctl="${d.id}">${addCtl(d)}</div></div>`;
+  return `<article class="bg-ink hair rounded-2xl p-2.5 sm:p-3 flex flex-col">
+    <div class="ph relative aspect-[4/3] rounded-xl overflow-hidden flex items-center justify-center text-4xl sm:text-5xl"><span aria-hidden="true">${EMOJI[d.cat]||"🍽️"}</span>${photo}
+      <span data-badge class="absolute top-2 left-2 bg-ink/85 text-cream text-[11px] sm:text-xs font-semibold rounded-full px-2.5 py-1 backdrop-blur">${badgeTxt(d,size)}</span></div>
+    <div class="pt-3 px-1 flex flex-col flex-1">
+      <div class="flex items-start gap-2"><span class="veg" title="Pure Veg" aria-label="Pure Veg"><i></i></span><h3 class="font-bold text-sm sm:text-base leading-snug">${d.name}</h3></div>
+      <p class="text-mute text-xs mt-1 line-clamp-2" title="${desc.replace(/"/g,'&quot;')}">${desc}</p>
+      <div class="border-t border-dashed border-gold/30 mt-3 pt-3 mt-auto">${row}</div>
+    </div></article>`;
+}
+function renderTabs(){
+  $("#tabs").innerHTML=["All",...CONFIG.categories].map(c=>`<button data-cat="${c}" class="tab hair rounded-full px-4 py-2 text-sm whitespace-nowrap ${c===cat?'on':''}">${c}</button>`).join("");
+}
+function renderMenu(){
+  const cats=cat==="All"?CONFIG.categories:[cat];
+  $("#grid").innerHTML=cats.map(c=>{
+    const items=CONFIG.menu.filter(d=>d.cat===c); if(!items.length) return "";
+    return `<div class="mb-10"><h3 class="font-serif font-bold text-2xl md:text-3xl uppercase tracking-wide text-gold">${c}</h3><p class="italic text-mute text-sm mt-1 mb-5">${CONFIG.taglines[c]||""}</p><div class="grid grid-cols-2 max-[359px]:grid-cols-1 md:grid-cols-3 xl:grid-cols-4 gap-3 sm:gap-5">${items.map(card).join("")}</div></div>`;
+  }).join("");
+  hydrate($("#grid"));
+}
+function totals(){
+  const sub=Object.entries(cart).reduce((s,[k,q])=>{const [id,size]=k.split("|");return s+priceOf(itemOf(id),size)*q},0);
+  const gst=sub*CONFIG.gstPercent/100;
+  const fee=!sub?0:type==="delivery"?CONFIG.deliveryFee+CONFIG.packingFee:type==="pickup"?CONFIG.packingFee:0;
+  return {sub,gst,fee,total:sub+gst+fee};
+}
+function renderCart(){
+  const n=Object.values(cart).reduce((a,b)=>a+b,0);
+  $("#badge").textContent=n; $("#badge").classList.toggle("hidden",!n);
+  const keys=Object.keys(cart);
+  $("#items").innerHTML=keys.length?keys.map(k=>{const [id,size]=k.split("|"),d=itemOf(id);
+    return `<div class="flex gap-3 items-center">
+    <div class="flex-1 min-w-0"><div class="font-medium">${d.name}${size?` <span class="text-xs text-gold border border-gold/40 rounded-full px-2 py-0.5 ml-1">${size}</span>`:""}</div><div class="text-gold text-sm">${inr(priceOf(d,size)*cart[k])} <span class="text-mute text-xs">(${inr(priceOf(d,size))} each)</span></div>
+    <div class="flex items-center gap-3 mt-1 text-gold"><button data-dec="${k}" class="w-9 h-9 hair rounded" aria-label="Remove one">−</button><span class="text-cream">${cart[k]}</span><button data-add="${k}" class="w-9 h-9 hair rounded" aria-label="Add one">+</button></div></div>
+    <button data-del="${k}" class="text-mute hover:text-red-400 text-xl" aria-label="Remove item">&times;</button></div>`}).join("")
+    :`<p class="text-mute text-center mt-16">Your cart is empty. Add a dish from the menu.</p>`;
+  $("#cartFoot").classList.toggle("hidden",!keys.length);
+  const t=totals();
+  $("#sSub").textContent=inr(t.sub);
+  $("#rGst").classList.toggle("hidden",!CONFIG.gstPercent); $("#gstL").textContent=`GST (${CONFIG.gstPercent}%)`; $("#sGst").textContent=inr(t.gst);
+  $("#rFee").classList.toggle("hidden",!t.fee); $("#sFee").textContent=inr(t.fee);
+  $("#sTot").textContent=inr(t.total);
+  $("#otypes").innerHTML=[["dinein","Dine-In"],["pickup","Pickup"],["delivery","Delivery"]].map(([k,l])=>`<button data-type="${k}" class="tab hair rounded-lg py-2 ${k===type?'on':''}">${l}</button>`).join("");
+  document.querySelectorAll("[data-ctl]").forEach(e=>e.innerHTML=addCtl(itemOf(e.dataset.ctl)));
+}
+const openCart=o=>{document.body.style.overflow=o?"hidden":"";$("#drawer").classList.toggle("translate-x-full",!o);$("#ov").classList.toggle("hidden",!o)};
+
+document.addEventListener("click",e=>{
+  const b=e.target.closest("button"); if(!b) return; const d=b.dataset;
+  if(d.add){cart[d.add]=(cart[d.add]||0)+1;renderCart()}
+  else if(d.dec){cart[d.dec]--; if(cart[d.dec]<=0) delete cart[d.dec]; renderCart()}
+  else if(d.del){delete cart[d.del];renderCart()}
+  else if(d.cat){cat=d.cat;renderTabs();renderMenu();$("#tabs .on")?.scrollIntoView({inline:"center",block:"nearest",behavior:"smooth"})}
+  else if(d.type){type=d.type;renderCart()}
+  else if(d.size){
+    const [id,s]=d.size.split("|"); sel[id]=s;
+    const it=itemOf(id), art=b.closest("article");
+    art.querySelectorAll("[data-size]").forEach(x=>x.classList.toggle("on",x===b));
+    art.querySelector("[data-price]").textContent=inr(priceOf(it,s));
+    art.querySelector("[data-badge]").textContent=badgeTxt(it,s);
+    art.querySelector("[data-ctl]").innerHTML=addCtl(it);
+  }
+});
+$("#cartBtn").onclick=()=>openCart(true); $("#closeCart").onclick=$("#ov").onclick=()=>openCart(false);
+$("#burger").onclick=()=>$("#mnav").classList.toggle("open"); $("#mnav").onclick=()=>$("#mnav").classList.remove("open");
+addEventListener("keydown",e=>{if(e.key==="Escape"){openCart(false);$("#mnav").classList.remove("open")}});
+const show=(el,v)=>{el.classList.toggle("hidden",!v);el.classList.toggle("flex",v)};
+const payMode=()=>document.querySelector('input[name="pay"]:checked').value;
+function syncPay(){ $("#upiBox").classList.toggle("hidden",payMode()!=="upi"); $("#upiAmt").textContent=inr(totals().total); }
+document.querySelectorAll('input[name="pay"]').forEach(r=>r.onchange=syncPay);
+
+$("#checkout").onclick=()=>{
+  const dine=type==="dinein", del=type==="delivery";
+  $("#addrWrap").style.display=type==="pickup"?"none":"";
+  $("#fAddrIn").required=type!=="pickup";
+  $("#addrL").textContent=dine?"Table number":"Delivery address";
+  $("#cashL").textContent=del?"Cash on Delivery":"Pay at Counter";
+  syncPay(); show($("#co"),true);
+};
+$("#coCancel").onclick=()=>show($("#co"),false);
+
+$("#form").onsubmit=e=>{
+  e.preventDefault();
+  const t=totals(), oid="GH"+Date.now().toString().slice(-6);
+  const label={delivery:"Delivery",pickup:"Pickup",dinein:"Dine-In"}[type];
+  const lines=Object.entries(cart).map(([k,q])=>{const [id,size]=k.split("|"),d=itemOf(id);return `${q} x ${d.name}${size?` (${size})`:""} - ${inr(priceOf(d,size)*q)}`});
+  const where=type==="dinein"?`Table: ${$("#fAddrIn").value}`:type==="delivery"?`Address: ${$("#fAddrIn").value}`:"Pickup at café";
+  const upi=payMode()==="upi", utr=$("#fUtr").value.trim();
+  const payTxt=upi?`PhonePe UPI${utr?` (UTR: ${utr})`:" (UTR not provided)"}`:(type==="delivery"?"Cash on Delivery":"Pay at Counter");
+  let extra="";
+  if(CONFIG.gstPercent) extra+=`\nGST (${CONFIG.gstPercent}%): ${inr(t.gst)}`;
+  if(t.fee) extra+=`\nPacking & delivery: ${inr(t.fee)}`;
+  const msg=`*New Order ${oid}* - ${CONFIG.restaurant}\n\n${lines.join("\n")}\n\nSubtotal: ${inr(t.sub)}${extra}\n*Total: ${inr(t.total)}*\n\nOrder type: ${label}\n${where}\nName: ${$("#fName").value}\nPhone: ${$("#fTel").value}\nPayment: ${payTxt}`;
+  $("#oid").textContent=oid;
+  $("#osum").innerHTML=lines.map(l=>`<div>${l}</div>`).join("")+`<div class="text-cream font-semibold pt-2 border-t border-gold/20 mt-2">Total ${inr(t.total)} · ${label} · ${upi?"PhonePe UPI":"Cash"}</div>`;
+  $("#wa").href=waLink(msg);
+  show($("#co"),false); openCart(false); show($("#done"),true);
+};
+$("#newOrder").onclick=()=>{cart={};$("#form").reset();show($("#done"),false);renderCart()};
+
+/* ---------- static content from CONFIG ---------- */
+$("#payMerchant").textContent="Merchant: "+CONFIG.upiMerchantName; $("#merchant").textContent=CONFIG.upiMerchantName;
+$("#tagline").textContent=CONFIG.tagline; $("#heroHours").textContent=CONFIG.hours;
+$("#cHours").textContent=CONFIG.hours; $("#fHours").textContent=CONFIG.hours; $("#fTag").textContent=CONFIG.tagline;
+$("#cPhone").textContent=CONFIG.phoneDisplay; $("#fPhone").textContent=CONFIG.phoneDisplay;
+const links=[
+  {href:`tel:${CONFIG.phoneTel}`,icon:ICON.phone,label:"Call to order"},
+  {href:waLink(),icon:ICON.wa,label:"WhatsApp orders",ext:1},
+  {href:CONFIG.instagram,icon:ICON.ig,label:"Instagram",ext:1},
+  {href:CONFIG.facebook,icon:ICON.fb,label:"Facebook",ext:1}
+];
+const mk=(l,cls)=>`<a href="${l.href}" ${l.ext?'target="_blank" rel="noopener"':''} class="social ${cls}" aria-label="${l.label}" title="${l.label}">${l.icon}</a>`;
+$("#contactBtns").innerHTML=links.map(l=>`<div class="flex flex-col items-center gap-2">${mk(l,"")}<span class="text-xs text-mute">${l.label}</span></div>`).join("");
+$("#footBtns").innerHTML=links.map(l=>mk(l,"sm")).join("");
+$("#fabs").innerHTML=
+  `<a href="${waLink()}" target="_blank" rel="noopener" aria-label="Order on WhatsApp" class="fab btn w-12 h-12 !rounded-full flex items-center justify-center transition">${ICON.wa}</a>`+
+  `<a href="tel:${CONFIG.phoneTel}" aria-label="Call us" class="fab w-12 h-12 rounded-full flex items-center justify-center bg-coal border border-gold/60 text-gold transition">${ICON.phone}</a>`;
+$("#yr").textContent=new Date().getFullYear();
+renderTabs(); renderMenu(); renderCart(); hydrate();
+</script>
+</body>
+</html>
